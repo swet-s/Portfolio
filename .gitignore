@@ -14,6 +14,10 @@
 /.firebaserc
 /firebase.json
 
+# copied from the CV repo by `npm run sync-resume`
+/public/resume.json
+/public/resume.pdf
+
 # misc
 .DS_Store
 .env

@@ -26,6 +26,8 @@
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
+    "sync-resume": "cp ../../CV/resume.json ../../CV/resume.pdf public/",
+    "deploy": "npm run sync-resume && npm run build && firebase deploy --only hosting",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
